@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-27T23:11:10.245Z",
-  "count": 10,
+  "generatedAt": "2026-11-28T21:30:39.684Z",
+  "count": 7,
   "results": [
     {
       "id": "744000164094179",
@@ -40,45 +40,6 @@
       "priorityTier": "standard"
     },
     {
-      "id": "22109a8a-69ae-4296-a053-2828464286aa",
-      "title": "AI Data Specialist - Bengali (Singapore)",
-      "location": "Singapore",
-      "country": "Singapore",
-      "url": "https://jobs.lever.co/rws/22109a8a-69ae-4296-a053-2828464286aa",
-      "company": "RWS",
-      "source": "lever",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": 1794928604003,
-      "daysAgo": "10d"
-    },
-    {
-      "id": "08b56af2-ee39-4b90-ab7d-5f951c1f77af",
-      "title": "AI Data Specialist - Chinese (Mandarin or Cantonese) (Singapore)",
-      "location": "Singapore",
-      "country": "Singapore",
-      "url": "https://jobs.lever.co/rws/08b56af2-ee39-4b90-ab7d-5f951c1f77af",
-      "company": "RWS",
-      "source": "lever",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": 1794928620669,
-      "daysAgo": "10d"
-    },
-    {
-      "id": "3c982d89-255e-4495-b0d3-bd8c2dddd47f",
-      "title": "AI Data Specialist - Malay (Singapore)",
-      "location": "Singapore",
-      "country": "Singapore",
-      "url": "https://jobs.lever.co/rws/3c982d89-255e-4495-b0d3-bd8c2dddd47f",
-      "company": "RWS",
-      "source": "lever",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": 1794928635557,
-      "daysAgo": "10d"
-    },
-    {
       "id": "79953d72-60d4-43e0-8c8c-6eccda422dce",
       "title": "Software Engineer, Agent (New Grad 2027)",
       "location": "Singapore",
@@ -100,7 +61,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": 1795030741431,
-      "daysAgo": "9d"
+      "daysAgo": "10d"
     },
     {
       "id": "f345b525-b2e9-4dc1-bec1-85fb4c3b3cf2",
