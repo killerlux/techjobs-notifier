@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T14:09:19.744Z",
+  "generatedAt": "2026-11-29T14:11:53.169Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 677,
+    "healthy": 674,
     "degraded": 4,
     "empty": 36,
-    "fetch_error": 135,
+    "fetch_error": 138,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -36,6 +36,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/alignerr/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Allegiant Air",
+      "type": "lever",
+      "slug": "allegiantair",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -102,9 +111,9 @@
       "checkedUrls": []
     },
     {
-      "company": "Arc'teryx Equipment",
+      "company": "Arrive Logistics",
       "type": "lever",
-      "slug": "arcteryx.com",
+      "slug": "arrivelogistics",
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "This operation was aborted",
@@ -179,7 +188,7 @@
       "slug": "joinblink",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/joinblink/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/joinblink/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -260,7 +269,7 @@
       "slug": "citylitics",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/citylitics/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/citylitics/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -291,12 +300,21 @@
       "checkedUrls": []
     },
     {
+      "company": "Crest Industries",
+      "type": "lever",
+      "slug": "crestoperations",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "DataVisor",
       "type": "workable",
       "slug": "datavisor-jobs",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/datavisor-jobs/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/datavisor-jobs/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -359,7 +377,7 @@
       "slug": "eluvio",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/eluvio/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/eluvio/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -369,6 +387,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/cordtechnologies?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Ethena",
+      "type": "lever",
+      "slug": "ethena",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -422,7 +449,7 @@
       "slug": "futureplc",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/futureplc/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/futureplc/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -485,7 +512,7 @@
       "slug": "grayce",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/grayce/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/grayce/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -530,7 +557,7 @@
       "slug": "coldquanta",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/coldquanta/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/coldquanta/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -710,7 +737,7 @@
       "slug": "mlabs",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/mlabs/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/mlabs/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -800,7 +827,7 @@
       "slug": "pony-dot-ai",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -818,7 +845,7 @@
       "slug": "qodeworld",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/qodeworld/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/qodeworld/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -836,7 +863,7 @@
       "slug": "quantexa",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/quantexa/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/quantexa/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -953,7 +980,7 @@
       "slug": "scitec",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/scitec/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/scitec/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -1088,7 +1115,7 @@
       "slug": "thorlabs",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/thorlabs/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/thorlabs/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -1124,7 +1151,7 @@
       "slug": "tokamak-energy",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/tokamak-energy/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/tokamak-energy/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -1142,7 +1169,7 @@
       "slug": "trexquant",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/trexquant/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/trexquant/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
@@ -1160,7 +1187,7 @@
       "slug": "twgai",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://apply.workable.com/api/v3/accounts/twgai/jobs?limit=200 -> 429",
+      "error": "https://apply.workable.com/api/v3/accounts/twgai/jobs?limit=200 -> 404",
       "checkedUrls": []
     },
     {
