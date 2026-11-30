@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T14:11:53.169Z",
+  "generatedAt": "2026-11-30T16:51:31.830Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 674,
+    "healthy": 678,
     "degraded": 4,
     "empty": 36,
-    "fetch_error": 138,
+    "fetch_error": 134,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -36,15 +36,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/alignerr/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Allegiant Air",
-      "type": "lever",
-      "slug": "allegiantair",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -108,15 +99,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/aprio?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Arrive Logistics",
-      "type": "lever",
-      "slug": "arrivelogistics",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -300,15 +282,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Crest Industries",
-      "type": "lever",
-      "slug": "crestoperations",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "DataVisor",
       "type": "workable",
       "slug": "datavisor-jobs",
@@ -387,15 +360,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/cordtechnologies?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Ethena",
-      "type": "lever",
-      "slug": "ethena",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
