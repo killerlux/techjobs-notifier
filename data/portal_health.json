@@ -1,16 +1,25 @@
 {
-  "generatedAt": "2026-11-30T16:51:31.830Z",
+  "generatedAt": "2026-12-01T23:47:56.791Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 678,
+    "healthy": 669,
     "degraded": 4,
-    "empty": 36,
-    "fetch_error": 134,
+    "empty": 37,
+    "fetch_error": 142,
     "unsupported": 1457,
     "misconfigured": 1
   },
   "results": [
+    {
+      "company": "2nd Order Solutions",
+      "type": "lever",
+      "slug": "2os",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
     {
       "company": "AGILE Space Industries",
       "type": "greenhouse",
@@ -363,6 +372,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Entrata",
+      "type": "lever",
+      "slug": "entrata",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Fermat",
       "type": "ashby",
       "slug": "fermat",
@@ -462,6 +480,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Gopuff",
+      "type": "lever",
+      "slug": "gopuff",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://api.lever.co/v0/postings/gopuff?mode=json -> 502",
+      "checkedUrls": []
+    },
+    {
       "company": "Grammarly",
       "type": "greenhouse",
       "slug": "grammarly",
@@ -495,6 +522,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/helionenergy/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Hermeus",
+      "type": "lever",
+      "slug": "hermeus",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -585,6 +621,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/letsgetchecked/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Lever",
+      "type": "lever",
+      "slug": "leverdemo-8",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -687,6 +732,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Metergy Solutions",
+      "type": "lever",
+      "slug": "metergysolutions",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Millennium Space Systems",
       "type": "greenhouse",
       "slug": "millenniumspacesystems",
@@ -738,6 +792,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://jobs.ashbyhq.com/newfront -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Nextech Systems",
+      "type": "lever",
+      "slug": "nextech",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -975,15 +1038,6 @@
       "checkedUrls": []
     },
     {
-      "company": "SHEIN",
-      "type": "greenhouse",
-      "slug": "shein",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "https://boards-api.greenhouse.io/v1/boards/shein/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
       "company": "South West Water",
       "type": "lever",
       "slug": "southwestwater",
@@ -1215,6 +1269,24 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/wolve?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "xAI",
+      "type": "greenhouse",
+      "slug": "xai",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Zuma",
+      "type": "lever",
+      "slug": "getzuma",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://api.lever.co/v0/postings/getzuma?mode=json -> 404",
       "checkedUrls": []
     },
     {
