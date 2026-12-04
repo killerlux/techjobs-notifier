@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T04:55:36.547Z",
+  "generatedAt": "2026-12-04T05:54:39.931Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 675,
+    "healthy": 673,
     "degraded": 4,
-    "empty": 38,
-    "fetch_error": 135,
+    "empty": 39,
+    "fetch_error": 136,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -972,6 +972,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/sensortower?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "SHEIN",
+      "type": "greenhouse",
+      "slug": "shein",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://boards-api.greenhouse.io/v1/boards/shein/jobs?content=true -> 404",
       "checkedUrls": []
     },
     {
