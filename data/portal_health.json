@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T05:54:39.931Z",
+  "generatedAt": "2026-12-05T14:17:29.005Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 673,
+    "healthy": 672,
     "degraded": 4,
     "empty": 39,
-    "fetch_error": 136,
+    "fetch_error": 137,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -450,6 +450,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/gafg/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "GMO",
+      "type": "lever",
+      "slug": "gmo",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
