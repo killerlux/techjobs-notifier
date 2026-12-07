@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-03T15:59:31.942Z",
-  "count": 4,
+  "generatedAt": "2026-12-07T14:38:49.556Z",
+  "count": 5,
   "results": [
+    {
+      "id": "744000165735748",
+      "title": "Graduate Electrical Engineer (Transmission & Distribution) - Edinburgh or Glasgow - May 27 onwards",
+      "location": "Edinburgh, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000165735748",
+      "company": "AECOM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-07T12:04:05.626Z",
+      "daysAgo": "0d"
+    },
+    {
+      "id": "744000165735569",
+      "title": "Graduate Electrical Engineer (Transmission & Distribution) - Manchester - May 27 onwards",
+      "location": "Manchester, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000165735569",
+      "company": "AECOM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-07T12:02:19.349Z",
+      "daysAgo": "0d"
+    },
     {
       "id": "744000164585440",
       "title": "Graduate STEM Developer (January 2027)",
@@ -36,19 +62,6 @@
       "source": "ashby",
       "matchReason": "level+tech",
       "priorityTier": "standard"
-    },
-    {
-      "id": "4951979101",
-      "title": "Graduate Software Engineer",
-      "location": "Spain",
-      "country": "Spain",
-      "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4951979101",
-      "company": "Fever Up",
-      "source": "greenhouse",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-11-26T06:55:51-05:00",
-      "daysAgo": "10d"
     }
   ]
 }
