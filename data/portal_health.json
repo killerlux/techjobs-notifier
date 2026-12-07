@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T14:21:19.238Z",
+  "generatedAt": "2026-12-07T16:56:35.255Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 673,
+    "healthy": 668,
     "degraded": 4,
-    "empty": 39,
-    "fetch_error": 136,
+    "empty": 38,
+    "fetch_error": 142,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -18,6 +18,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/agilespaceindustries/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Agtonomy",
+      "type": "lever",
+      "slug": "agtonomy",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -161,7 +170,7 @@
       "slug": "beta",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://api.lever.co/v0/postings/beta?mode=json -> 404",
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -273,12 +282,39 @@
       "checkedUrls": []
     },
     {
+      "company": "Constellation Technologies",
+      "type": "lever",
+      "slug": "cti-md",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Continue",
       "type": "ashby",
       "slug": "continue",
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://jobs.ashbyhq.com/continue -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Cribl",
+      "type": "greenhouse",
+      "slug": "cribl",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "CrowdGen by Appen",
+      "type": "lever",
+      "slug": "appen",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -306,6 +342,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/deepmind/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Delta Solutions & Strategies",
+      "type": "lever",
+      "slug": "deltasands",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -342,6 +387,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/eknengineering/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Elf Beauty",
+      "type": "lever",
+      "slug": "elfbeauty",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://api.lever.co/v0/postings/elfbeauty?mode=json -> 502",
       "checkedUrls": []
     },
     {
