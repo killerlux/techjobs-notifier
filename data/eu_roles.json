@@ -1,33 +1,7 @@
 {
-  "generatedAt": "2026-12-07T14:38:49.556Z",
-  "count": 5,
+  "generatedAt": "2026-12-08T03:58:04.503Z",
+  "count": 3,
   "results": [
-    {
-      "id": "744000165735748",
-      "title": "Graduate Electrical Engineer (Transmission & Distribution) - Edinburgh or Glasgow - May 27 onwards",
-      "location": "Edinburgh, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000165735748",
-      "company": "AECOM",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-07T12:04:05.626Z",
-      "daysAgo": "0d"
-    },
-    {
-      "id": "744000165735569",
-      "title": "Graduate Electrical Engineer (Transmission & Distribution) - Manchester - May 27 onwards",
-      "location": "Manchester, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000165735569",
-      "company": "AECOM",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-07T12:02:19.349Z",
-      "daysAgo": "0d"
-    },
     {
       "id": "744000164585440",
       "title": "Graduate STEM Developer (January 2027)",
@@ -39,7 +13,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-01T15:29:33.267Z",
-      "daysAgo": "5d"
+      "daysAgo": "6d"
     },
     {
       "id": "d0e78ab0-92ac-4fec-a667-837fa371b1db",
