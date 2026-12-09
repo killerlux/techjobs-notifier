@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-08T03:58:04.503Z",
-  "count": 3,
+  "generatedAt": "2026-12-09T13:12:56.111Z",
+  "count": 4,
   "results": [
+    {
+      "id": "744000166176920",
+      "title": "Graduate EC&I Engineer",
+      "location": "Glasgow, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/assystem/postings/744000166176920",
+      "company": "ASSYSTEM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-09T10:11:59.726Z",
+      "daysAgo": "0d"
+    },
     {
       "id": "744000164585440",
       "title": "Graduate STEM Developer (January 2027)",
