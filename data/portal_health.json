@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T16:38:29.601Z",
+  "generatedAt": "2026-12-09T18:54:52.956Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 671,
+    "healthy": 672,
     "degraded": 4,
-    "empty": 39,
+    "empty": 38,
     "fetch_error": 138,
     "unsupported": 1457,
     "misconfigured": 1
@@ -225,15 +225,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/cesiumastro?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "CGS Federal (Contact Government Services)",
-      "type": "lever",
-      "slug": "cgsfederal",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -594,6 +585,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://jobs.ashbyhq.com/kikoff -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Lendable",
+      "type": "ashby",
+      "slug": "lendable",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://jobs.ashbyhq.com/lendable -> 404",
       "checkedUrls": []
     },
     {
