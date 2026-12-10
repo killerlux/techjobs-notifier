@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-09T13:12:56.111Z",
-  "count": 4,
+  "generatedAt": "2026-12-10T04:24:08.058Z",
+  "count": 9,
   "results": [
+    {
+      "id": "744000166286439",
+      "title": "Graduate Bridge Structures Engineer – Basingstoke (2027 Start)",
+      "location": "Basingstoke, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000166286439",
+      "company": "AECOM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-09T17:28:09.073Z",
+      "daysAgo": "0d"
+    },
     {
       "id": "744000166176920",
       "title": "Graduate EC&I Engineer",
@@ -16,6 +29,45 @@
       "daysAgo": "0d"
     },
     {
+      "id": "744000166224737",
+      "title": "Graduate EC&I Engineer",
+      "location": "Newcastle, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/assystem/postings/744000166224737",
+      "company": "ASSYSTEM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-09T13:33:39.179Z",
+      "daysAgo": "0d"
+    },
+    {
+      "id": "744000166226380",
+      "title": "Graduate EC&I Engineer",
+      "location": "Bridgwater, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/assystem/postings/744000166226380",
+      "company": "ASSYSTEM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-09T13:35:12.313Z",
+      "daysAgo": "0d"
+    },
+    {
+      "id": "744000166228409",
+      "title": "Graduate EC&I Engineer",
+      "location": "Derby, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/assystem/postings/744000166228409",
+      "company": "ASSYSTEM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-09T13:36:37.457Z",
+      "daysAgo": "0d"
+    },
+    {
       "id": "744000164585440",
       "title": "Graduate STEM Developer (January 2027)",
       "location": "Belfast, gb",
@@ -26,7 +78,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-01T15:29:33.267Z",
-      "daysAgo": "7d"
+      "daysAgo": "8d"
     },
     {
       "id": "d0e78ab0-92ac-4fec-a667-837fa371b1db",
@@ -49,6 +101,19 @@
       "source": "ashby",
       "matchReason": "level+tech",
       "priorityTier": "standard"
+    },
+    {
+      "id": "744000166263959",
+      "title": "Railway Overhead Line Equipment Junior Engineer",
+      "location": "Madrid, es",
+      "country": "Spain",
+      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000166263959",
+      "company": "AECOM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-09T15:52:15.019Z",
+      "daysAgo": "0d"
     }
   ]
 }
