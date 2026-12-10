@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T18:54:52.956Z",
+  "generatedAt": "2026-12-10T20:49:12.978Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 672,
-    "degraded": 4,
+    "healthy": 670,
+    "degraded": 3,
     "empty": 38,
-    "fetch_error": 138,
+    "fetch_error": 141,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -279,6 +279,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://jobs.ashbyhq.com/continue -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Cority",
+      "type": "lever",
+      "slug": "cority",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://api.lever.co/v0/postings/cority?mode=json -> 404",
       "checkedUrls": []
     },
     {
@@ -993,6 +1002,15 @@
       "checkedUrls": []
     },
     {
+      "company": "SF Giants",
+      "type": "lever",
+      "slug": "sfgiants",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "SHEIN",
       "type": "greenhouse",
       "slug": "shein",
@@ -1233,6 +1251,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/wolve?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Wyetech",
+      "type": "lever",
+      "slug": "wyetechllc",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
