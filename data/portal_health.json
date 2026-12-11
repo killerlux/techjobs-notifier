@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T20:49:12.978Z",
+  "generatedAt": "2026-12-11T21:56:18.275Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 670,
-    "degraded": 3,
-    "empty": 38,
-    "fetch_error": 141,
+    "healthy": 666,
+    "degraded": 4,
+    "empty": 40,
+    "fetch_error": 142,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -480,6 +480,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Gopuff",
+      "type": "lever",
+      "slug": "gopuff",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Grammarly",
       "type": "greenhouse",
       "slug": "grammarly",
@@ -567,6 +576,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/interfaceai/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "ION Group",
+      "type": "lever",
+      "slug": "ion",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -804,6 +822,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Parallel Wireless",
+      "type": "lever",
+      "slug": "parallelwireless",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Pioneering Evolution",
       "type": "greenhouse",
       "slug": "pioneeringevolution",
@@ -999,15 +1026,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/sensortower?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "SF Giants",
-      "type": "lever",
-      "slug": "sfgiants",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1251,15 +1269,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/wolve?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Wyetech",
-      "type": "lever",
-      "slug": "wyetechllc",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
