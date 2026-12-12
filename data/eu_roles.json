@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T03:34:40.540Z",
-  "count": 8,
+  "generatedAt": "2026-12-12T19:14:06.879Z",
+  "count": 7,
   "results": [
     {
       "id": "744000166176920",
@@ -13,7 +13,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-09T10:11:59.726Z",
-      "daysAgo": "2d"
+      "daysAgo": "3d"
     },
     {
       "id": "744000166224737",
@@ -26,7 +26,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-09T13:33:39.179Z",
-      "daysAgo": "2d"
+      "daysAgo": "3d"
     },
     {
       "id": "744000166226380",
@@ -39,7 +39,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-09T13:35:12.313Z",
-      "daysAgo": "2d"
+      "daysAgo": "3d"
     },
     {
       "id": "744000166228409",
@@ -52,20 +52,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-09T13:36:37.457Z",
-      "daysAgo": "2d"
-    },
-    {
-      "id": "744000164585440",
-      "title": "Graduate STEM Developer (January 2027)",
-      "location": "Belfast, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/dataintellect/postings/744000164585440",
-      "company": "Data Intellect",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-01T15:29:33.267Z",
-      "daysAgo": "10d"
+      "daysAgo": "3d"
     },
     {
       "id": "744000166641080",
@@ -78,7 +65,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-11T12:11:07.693Z",
-      "daysAgo": "0d"
+      "daysAgo": "1d"
     },
     {
       "id": "d0e78ab0-92ac-4fec-a667-837fa371b1db",
