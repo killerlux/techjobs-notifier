@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-12T20:41:32.989Z",
+  "generatedAt": "2026-12-13T19:53:42.288Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 669,
+    "healthy": 667,
     "degraded": 4,
     "empty": 40,
-    "fetch_error": 139,
+    "fetch_error": 141,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -36,6 +36,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/alignerr/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Allegiant Air",
+      "type": "lever",
+      "slug": "allegiantair",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -72,6 +81,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/amplitude/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Anomali",
+      "type": "lever",
+      "slug": "anomali",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
