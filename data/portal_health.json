@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:06:38.241Z",
+  "generatedAt": "2026-12-16T15:57:10.556Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
@@ -225,6 +225,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/cesiumastro?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "CGS Federal (Contact Government Services)",
+      "type": "lever",
+      "slug": "cgsfederal",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -927,15 +936,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://jobs.ashbyhq.com/remi -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Revefi",
-      "type": "lever",
-      "slug": "revefi",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "https://api.lever.co/v0/postings/revefi?mode=json -> 502",
       "checkedUrls": []
     },
     {
