@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:14:06.879Z",
+  "generatedAt": "2026-12-16T05:07:51.158Z",
   "count": 7,
   "results": [
     {
@@ -26,7 +26,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-09T13:33:39.179Z",
-      "daysAgo": "5d"
+      "daysAgo": "6d"
     },
     {
       "id": "744000166226380",
@@ -39,7 +39,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-09T13:35:12.313Z",
-      "daysAgo": "5d"
+      "daysAgo": "6d"
     },
     {
       "id": "744000166228409",
@@ -52,20 +52,20 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-09T13:36:37.457Z",
-      "daysAgo": "5d"
+      "daysAgo": "6d"
     },
     {
-      "id": "744000166641080",
-      "title": "Graduate Structural Engineer 2027 ",
-      "location": "Birmingham, gb",
+      "id": "744000167255199",
+      "title": "Junior Information Security Officer",
+      "location": "London, gb",
       "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000166641080",
-      "company": "Ramboll",
+      "url": "https://api.smartrecruiters.com/v1/companies/experian/postings/744000167255199",
+      "company": "Experian",
       "source": "smartrecruiters",
       "matchReason": "level+tech",
       "priorityTier": "standard",
-      "postedAt": "2026-12-11T12:11:07.693Z",
-      "daysAgo": "3d"
+      "postedAt": "2026-12-15T16:03:07.544Z",
+      "daysAgo": "0d"
     },
     {
       "id": "d0e78ab0-92ac-4fec-a667-837fa371b1db",
