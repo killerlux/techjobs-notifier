@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-16T15:57:10.556Z",
+  "generatedAt": "2026-12-17T11:39:04.231Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 666,
+    "healthy": 667,
     "degraded": 4,
     "empty": 41,
-    "fetch_error": 141,
+    "fetch_error": 140,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -225,15 +225,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/cesiumastro?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "CGS Federal (Contact Government Services)",
-      "type": "lever",
-      "slug": "cgsfederal",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
