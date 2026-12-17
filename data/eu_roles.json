@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T16:12:26.524Z",
-  "count": 8,
+  "generatedAt": "2026-12-17T10:16:40.554Z",
+  "count": 10,
   "results": [
     {
       "id": "744000166224737",
@@ -81,6 +81,19 @@
       "daysAgo": "0d"
     },
     {
+      "id": "744000167622339",
+      "title": "Graduate Engineer - Tunnels & Underground Space",
+      "location": "Leeds, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000167622339",
+      "company": "Ramboll",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-17T09:17:07.012Z",
+      "daysAgo": "0d"
+    },
+    {
       "id": "d0e78ab0-92ac-4fec-a667-837fa371b1db",
       "title": "Software Engineer, Agent (New Grad 2027)",
       "location": "London",
@@ -101,6 +114,19 @@
       "source": "ashby",
       "matchReason": "level+tech",
       "priorityTier": "standard"
+    },
+    {
+      "id": "744000167630671",
+      "title": "Junior Engineer - RAMS",
+      "location": "Madrid, es",
+      "country": "Spain",
+      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000167630671",
+      "company": "AECOM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-17T10:00:44.331Z",
+      "daysAgo": "0d"
     }
   ]
 }
