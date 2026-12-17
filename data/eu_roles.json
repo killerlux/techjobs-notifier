@@ -1,46 +1,7 @@
 {
-  "generatedAt": "2026-12-17T10:16:40.554Z",
-  "count": 10,
+  "generatedAt": "2026-12-17T16:47:03.978Z",
+  "count": 8,
   "results": [
-    {
-      "id": "744000166224737",
-      "title": "Graduate EC&I Engineer",
-      "location": "Newcastle, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/assystem/postings/744000166224737",
-      "company": "ASSYSTEM",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-09T13:33:39.179Z",
-      "daysAgo": "7d"
-    },
-    {
-      "id": "744000166226380",
-      "title": "Graduate EC&I Engineer",
-      "location": "Bridgwater, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/assystem/postings/744000166226380",
-      "company": "ASSYSTEM",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-09T13:35:12.313Z",
-      "daysAgo": "7d"
-    },
-    {
-      "id": "744000166228409",
-      "title": "Graduate EC&I Engineer",
-      "location": "Derby, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/assystem/postings/744000166228409",
-      "company": "ASSYSTEM",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-09T13:36:37.457Z",
-      "daysAgo": "7d"
-    },
     {
       "id": "744000167255199",
       "title": "Junior Information Security Officer",
@@ -52,7 +13,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-15T16:03:07.544Z",
-      "daysAgo": "1d"
+      "daysAgo": "2d"
     },
     {
       "id": "744000167448542",
@@ -65,7 +26,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-16T14:52:42.244Z",
-      "daysAgo": "0d"
+      "daysAgo": "1d"
     },
     {
       "id": "744000167427729",
@@ -78,19 +39,32 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-16T13:10:46.648Z",
-      "daysAgo": "0d"
+      "daysAgo": "1d"
     },
     {
-      "id": "744000167622339",
-      "title": "Graduate Engineer - Tunnels & Underground Space",
+      "id": "744000167714805",
+      "title": "Graduate Engineer - Tunnels & Underground Space (Leeds) 2027",
       "location": "Leeds, gb",
       "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000167622339",
+      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000167714805",
       "company": "Ramboll",
       "source": "smartrecruiters",
       "matchReason": "level+tech",
       "priorityTier": "standard",
-      "postedAt": "2026-12-17T09:17:07.012Z",
+      "postedAt": "2026-12-17T16:16:44.777Z",
+      "daysAgo": "0d"
+    },
+    {
+      "id": "744000167713051",
+      "title": "Graduate Engineer - Tunnels & Underground Space (London) 2027",
+      "location": "London, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000167713051",
+      "company": "Ramboll",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-17T16:11:04.196Z",
       "daysAgo": "0d"
     },
     {
