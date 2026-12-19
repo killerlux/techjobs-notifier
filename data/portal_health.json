@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-18T11:16:06.014Z",
+  "generatedAt": "2026-12-19T10:43:59.644Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 657,
+    "healthy": 668,
     "degraded": 4,
-    "empty": 41,
-    "fetch_error": 150,
+    "empty": 40,
+    "fetch_error": 140,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -327,15 +327,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Delta Solutions & Strategies",
-      "type": "lever",
-      "slug": "deltasands",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "DoseSpot",
       "type": "ashby",
       "slug": "dosespot",
@@ -381,30 +372,12 @@
       "checkedUrls": []
     },
     {
-      "company": "Empire State Realty Trust",
-      "type": "lever",
-      "slug": "esrtreit",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "Encord",
       "type": "lever",
       "slug": "cordtechnologies",
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/cordtechnologies?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "EQ Bank",
-      "type": "lever",
-      "slug": "eqbank",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -498,15 +471,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Global Lending Services",
-      "type": "lever",
-      "slug": "glsllc",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "https://api.lever.co/v0/postings/glsllc?mode=json -> 502",
-      "checkedUrls": []
-    },
-    {
       "company": "GoodShip",
       "type": "ashby",
       "slug": "goodship",
@@ -549,24 +513,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/helionenergy/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Hermeus",
-      "type": "lever",
-      "slug": "hermeus",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
-      "company": "IDT Corporation",
-      "type": "lever",
-      "slug": "idt",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -624,15 +570,6 @@
       "checkedUrls": []
     },
     {
-      "company": "IntraFi",
-      "type": "lever",
-      "slug": "intrafi",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "Jerry",
       "type": "ashby",
       "slug": "jerry",
@@ -684,15 +621,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/letsgetchecked/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Lever",
-      "type": "lever",
-      "slug": "leverdemo",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -849,15 +777,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Nextech Systems",
-      "type": "lever",
-      "slug": "nextech",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "Nimble Robotics",
       "type": "lever",
       "slug": "nimbleai",
@@ -891,15 +810,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/overlandai/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Palantir",
-      "type": "lever",
-      "slug": "palantir",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
