@@ -1,6 +1,6 @@
 # EU New Grad Roles (auto-generated)
 
-- Updated: 2026-12-17T20:55:12.718Z
+- Updated: 2026-12-19T11:27:13.735Z
 - Countries: Luxembourg, France, Ireland, United Kingdom, Norway, Finland, Netherlands, Sweden, Singapore, Qatar, Iceland, Switzerland, Denmark, Belgium, Austria, Germany, Slovenia, Spain, Italy, Malta, Lithuania, Cyprus
 - Filters: entry-level + technical roles only, posted in last 10 days (or unknown date)
 - Priority: FAANG first, then CAC40
@@ -8,6 +8,7 @@
 
 | Company | Role | Tier | Country | Location | Posted | Source | Link |
 |---|---|---|---|---|---|---|---|
+| Dun & Bradstreet | Associate AI Software Engineer (R-20368) | standard | Ireland | Dublin - Ireland | 0d | lever | [Apply](https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349) |
 | Experian | Junior Information Security Officer | standard | United Kingdom | London, gb | 3d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/experian/postings/744000167255199) |
 | General Dynamics UK | Junior Electronics Engineer | standard | United Kingdom | Hastings, gb | 2d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167448542) |
 | General Dynamics UK | Junior Systems Integration Engineer | standard | United Kingdom | Oakdale, gb | 2d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167427729) |

@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-17T20:55:12.718Z",
-  "count": 7,
+  "generatedAt": "2026-12-19T11:27:13.735Z",
+  "count": 8,
   "results": [
+    {
+      "id": "e242fe96-130f-46d8-b8dd-1b44cb787349",
+      "title": "Associate AI Software Engineer (R-20368)",
+      "location": "Dublin - Ireland",
+      "country": "Ireland",
+      "url": "https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349",
+      "company": "Dun & Bradstreet",
+      "source": "lever",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": 1797619803627,
+      "daysAgo": "0d"
+    },
     {
       "id": "744000167255199",
       "title": "Junior Information Security Officer",
