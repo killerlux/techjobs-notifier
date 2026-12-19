@@ -10,8 +10,8 @@
 |---|---|---|---|---|---|---|---|
 | Dun & Bradstreet | Associate AI Software Engineer (R-20368) | standard | Ireland | Dublin - Ireland | 0d | lever | [Apply](https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349) |
 | Experian | Junior Information Security Officer | standard | United Kingdom | London, gb | 3d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/experian/postings/744000167255199) |
-| General Dynamics UK | Junior Electronics Engineer | standard | United Kingdom | Hastings, gb | 2d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167448542) |
-| General Dynamics UK | Junior Systems Integration Engineer | standard | United Kingdom | Oakdale, gb | 2d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167427729) |
+| General Dynamics UK | Junior Electronics Engineer | standard | United Kingdom | Hastings, gb | 3d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167448542) |
+| General Dynamics UK | Junior Systems Integration Engineer | standard | United Kingdom | Oakdale, gb | 3d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167427729) |
 | Ramboll | Graduate Engineer - Tunnels & Underground Space (Leeds) 2027 | standard | United Kingdom | Leeds, gb | 1d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000167714805) |
 | Ramboll | Graduate Engineer - Tunnels & Underground Space (London) 2027 | standard | United Kingdom | London, gb | 1d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000167713051) |
 | Sierra | Software Engineer, Agent (New Grad 2027) | standard | United Kingdom | London | - | ashby | [Apply](https://jobs.ashbyhq.com/sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db) |
