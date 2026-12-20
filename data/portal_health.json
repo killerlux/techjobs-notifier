@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T10:43:59.644Z",
+  "generatedAt": "2026-12-20T10:47:08.861Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 668,
+    "healthy": 665,
     "degraded": 4,
-    "empty": 40,
-    "fetch_error": 140,
+    "empty": 39,
+    "fetch_error": 144,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -180,6 +180,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/boomsupersonic/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Breeze.cash",
+      "type": "greenhouse",
+      "slug": "breezecash",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://boards-api.greenhouse.io/v1/boards/breezecash/jobs?content=true -> 404",
       "checkedUrls": []
     },
     {
@@ -813,6 +822,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Perforce",
+      "type": "lever",
+      "slug": "perforce",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Pioneering Evolution",
       "type": "greenhouse",
       "slug": "pioneeringevolution",
@@ -837,6 +855,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/procept-biorobotics?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Q-CTRL",
+      "type": "lever",
+      "slug": "q-ctrl",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1107,6 +1134,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/theswiftgroup/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "The Voleon Group",
+      "type": "lever",
+      "slug": "voleon",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
