@@ -8,7 +8,7 @@
 
 | Company | Role | Tier | Country | Location | Posted | Source | Link |
 |---|---|---|---|---|---|---|---|
-| Dun & Bradstreet | Associate AI Software Engineer (R-20368) | standard | Ireland | Dublin - Ireland | 1d | lever | [Apply](https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349) |
+| Dun & Bradstreet | Associate AI Software Engineer (R-20368) | standard | Ireland | Dublin - Ireland | 2d | lever | [Apply](https://jobs.lever.co/dnb/e242fe96-130f-46d8-b8dd-1b44cb787349) |
 | Experian | Junior Information Security Officer | standard | United Kingdom | London, gb | 5d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/experian/postings/744000167255199) |
 | General Dynamics UK | Junior Electronics Engineer | standard | United Kingdom | Hastings, gb | 4d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167448542) |
 | General Dynamics UK | Junior Systems Integration Engineer | standard | United Kingdom | Oakdale, gb | 4d | smartrecruiters | [Apply](https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167427729) |
