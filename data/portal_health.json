@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T10:47:08.861Z",
+  "generatedAt": "2026-12-21T12:55:49.756Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 665,
-    "degraded": 4,
-    "empty": 39,
-    "fetch_error": 144,
+    "healthy": 661,
+    "degraded": 5,
+    "empty": 40,
+    "fetch_error": 146,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -147,6 +147,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Beghou Consulting",
+      "type": "lever",
+      "slug": "beghouconsulting",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Benchling",
       "type": "greenhouse",
       "slug": "benchling",
@@ -210,6 +219,15 @@
       "checkedUrls": []
     },
     {
+      "company": "Canvas Worldwide",
+      "type": "lever",
+      "slug": "canvasww",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Capital Rx",
       "type": "greenhouse",
       "slug": "capitalrx",
@@ -225,6 +243,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/catbird?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Certik",
+      "type": "lever",
+      "slug": "certik",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -269,7 +296,7 @@
       "slug": "clearer",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://api.lever.co/v0/postings/clearer?mode=json -> 404",
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -369,6 +396,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/eknengineering/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Elf Beauty",
+      "type": "lever",
+      "slug": "elfbeauty",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -477,6 +513,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/gafg/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "GMO",
+      "type": "lever",
+      "slug": "gmo",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -822,15 +867,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Perforce",
-      "type": "lever",
-      "slug": "perforce",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "Pioneering Evolution",
       "type": "greenhouse",
       "slug": "pioneeringevolution",
@@ -855,15 +891,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/procept-biorobotics?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Q-CTRL",
-      "type": "lever",
-      "slug": "q-ctrl",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1134,15 +1161,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/theswiftgroup/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "The Voleon Group",
-      "type": "lever",
-      "slug": "voleon",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
