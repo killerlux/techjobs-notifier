@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T14:30:56.591Z",
-  "count": 17,
+  "generatedAt": "2026-12-22T20:40:05.082Z",
+  "count": 11,
   "results": [
     {
       "id": "e242fe96-130f-46d8-b8dd-1b44cb787349",
@@ -13,7 +13,33 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": 1797619803627,
-      "daysAgo": "3d"
+      "daysAgo": "4d"
+    },
+    {
+      "id": "744000168548929",
+      "title": "Graduate Structural Engineer - Manchester and Leeds (2027 start)",
+      "location": "Manchester, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000168548929",
+      "company": "AECOM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-22T14:56:46.552Z",
+      "daysAgo": "0d"
+    },
+    {
+      "id": "744000168549168",
+      "title": "Graduate Structural Engineer - Manchester and Leeds (2027 start)",
+      "location": "Leeds, gb",
+      "country": "United Kingdom",
+      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000168549168",
+      "company": "AECOM",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-22T14:57:35.430Z",
+      "daysAgo": "0d"
     },
     {
       "id": "744000167255199",
@@ -26,7 +52,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-15T16:03:07.544Z",
-      "daysAgo": "6d"
+      "daysAgo": "7d"
     },
     {
       "id": "744000167448542",
@@ -39,7 +65,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-16T14:52:42.244Z",
-      "daysAgo": "5d"
+      "daysAgo": "6d"
     },
     {
       "id": "744000167427729",
@@ -78,58 +104,6 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-21T17:10:01.538Z",
-      "daysAgo": "0d"
-    },
-    {
-      "id": "744000168209415",
-      "title": "Graduate Engineer – Civil Structures (Edinburgh) 2027 ",
-      "location": "Edinburgh, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168209415",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:18:18.160Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168209023",
-      "title": "Graduate Engineer – Civil Structures (London) 2027 ",
-      "location": "London, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168209023",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:15:44.768Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168209494",
-      "title": "Graduate Engineer – Civil Structures (Southampton) 2027 ",
-      "location": "Southampton, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168209494",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:17:05.522Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168211909",
-      "title": "Graduate Engineer – Highways (Birmingham) 2027",
-      "location": "Birmingham, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168211909",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:24:10.741Z",
       "daysAgo": "1d"
     },
     {
@@ -143,58 +117,6 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-21T11:25:27.609Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168210444",
-      "title": "Graduate Engineer – Highways (Chester) 2027",
-      "location": "Chester, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168210444",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:23:08.717Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168211539",
-      "title": "Graduate Engineer – Highways (Southampton) 2027",
-      "location": "Southampton, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168211539",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:22:08.613Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168211369",
-      "title": "Graduate Ground Engineer - Geotechnics (Birmingham) 2027",
-      "location": "Birmingham, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168211369",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:20:57.703Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168211189",
-      "title": "Graduate Ground Engineer - Geotechnics (London) 2027",
-      "location": "London, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168211189",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:19:42.359Z",
       "daysAgo": "1d"
     },
     {
