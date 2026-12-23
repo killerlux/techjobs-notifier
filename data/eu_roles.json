@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T20:40:05.082Z",
-  "count": 11,
+  "generatedAt": "2026-12-23T00:59:18.102Z",
+  "count": 10,
   "results": [
     {
       "id": "e242fe96-130f-46d8-b8dd-1b44cb787349",
@@ -40,19 +40,6 @@
       "priorityTier": "standard",
       "postedAt": "2026-12-22T14:57:35.430Z",
       "daysAgo": "0d"
-    },
-    {
-      "id": "744000167255199",
-      "title": "Junior Information Security Officer",
-      "location": "London, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/experian/postings/744000167255199",
-      "company": "Experian",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-15T16:03:07.544Z",
-      "daysAgo": "7d"
     },
     {
       "id": "744000167448542",
