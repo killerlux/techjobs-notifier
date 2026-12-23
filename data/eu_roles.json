@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T00:59:18.102Z",
-  "count": 10,
+  "generatedAt": "2026-12-23T14:45:09.305Z",
+  "count": 7,
   "results": [
     {
       "id": "e242fe96-130f-46d8-b8dd-1b44cb787349",
@@ -14,32 +14,6 @@
       "priorityTier": "standard",
       "postedAt": 1797619803627,
       "daysAgo": "4d"
-    },
-    {
-      "id": "744000168548929",
-      "title": "Graduate Structural Engineer - Manchester and Leeds (2027 start)",
-      "location": "Manchester, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000168548929",
-      "company": "AECOM",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-22T14:56:46.552Z",
-      "daysAgo": "0d"
-    },
-    {
-      "id": "744000168549168",
-      "title": "Graduate Structural Engineer - Manchester and Leeds (2027 start)",
-      "location": "Leeds, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/aecom2/postings/744000168549168",
-      "company": "AECOM",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-22T14:57:35.430Z",
-      "daysAgo": "0d"
     },
     {
       "id": "744000167448542",
@@ -65,20 +39,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-16T13:10:46.648Z",
-      "daysAgo": "6d"
-    },
-    {
-      "id": "744000168212409",
-      "title": "Graduate Engineer - Marine (Edinburgh) 2027",
-      "location": "Edinburgh, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168212409",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:27:44.448Z",
-      "daysAgo": "1d"
+      "daysAgo": "7d"
     },
     {
       "id": "744000168281740",
@@ -91,19 +52,6 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-21T17:10:01.538Z",
-      "daysAgo": "1d"
-    },
-    {
-      "id": "744000168211605",
-      "title": "Graduate Engineer – Highways (Bristol) 2027",
-      "location": "Bristol, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/ramboll3/postings/744000168211605",
-      "company": "Ramboll",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-21T11:25:27.609Z",
       "daysAgo": "1d"
     },
     {
@@ -127,6 +75,19 @@
       "source": "ashby",
       "matchReason": "level+tech",
       "priorityTier": "standard"
+    },
+    {
+      "id": "744000168744309",
+      "title": "Junior Software Developer (with German and English)",
+      "location": "Dresden, de",
+      "country": "Germany",
+      "url": "https://api.smartrecruiters.com/v1/companies/eurofins/postings/744000168744309",
+      "company": "Eurofins",
+      "source": "smartrecruiters",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": "2026-12-23T13:24:29.220Z",
+      "daysAgo": "0d"
     }
   ]
 }
