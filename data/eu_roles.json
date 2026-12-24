@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T14:45:09.305Z",
-  "count": 7,
+  "generatedAt": "2026-12-24T14:46:08.932Z",
+  "count": 6,
   "results": [
     {
       "id": "e242fe96-130f-46d8-b8dd-1b44cb787349",
@@ -39,7 +39,7 @@
       "matchReason": "level+tech",
       "priorityTier": "standard",
       "postedAt": "2026-12-16T13:10:46.648Z",
-      "daysAgo": "7d"
+      "daysAgo": "8d"
     },
     {
       "id": "744000168281740",
@@ -75,19 +75,6 @@
       "source": "ashby",
       "matchReason": "level+tech",
       "priorityTier": "standard"
-    },
-    {
-      "id": "744000168744309",
-      "title": "Junior Software Developer (with German and English)",
-      "location": "Dresden, de",
-      "country": "Germany",
-      "url": "https://api.smartrecruiters.com/v1/companies/eurofins/postings/744000168744309",
-      "company": "Eurofins",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-23T13:24:29.220Z",
-      "daysAgo": "0d"
     }
   ]
 }
