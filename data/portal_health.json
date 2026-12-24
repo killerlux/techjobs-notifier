@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T12:15:24.466Z",
+  "generatedAt": "2026-12-24T12:23:10.890Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
     "healthy": 666,
     "degraded": 4,
-    "empty": 39,
-    "fetch_error": 143,
+    "empty": 38,
+    "fetch_error": 144,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -207,6 +207,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/brooklinen/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Bumble",
+      "type": "lever",
+      "slug": "bumbleinc",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://api.lever.co/v0/postings/bumbleinc?mode=json -> 404",
       "checkedUrls": []
     },
     {
