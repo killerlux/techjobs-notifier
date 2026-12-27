@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T13:36:08.401Z",
-  "count": 5,
+  "generatedAt": "2026-12-27T16:27:41.600Z",
+  "count": 3,
   "results": [
     {
       "id": "e242fe96-130f-46d8-b8dd-1b44cb787349",
@@ -14,32 +14,6 @@
       "priorityTier": "standard",
       "postedAt": 1797619803627,
       "daysAgo": "8d"
-    },
-    {
-      "id": "744000167448542",
-      "title": "Junior Electronics Engineer",
-      "location": "Hastings, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167448542",
-      "company": "General Dynamics UK",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-16T14:52:42.244Z",
-      "daysAgo": "10d"
-    },
-    {
-      "id": "744000167427729",
-      "title": "Junior Systems Integration Engineer",
-      "location": "Oakdale, gb",
-      "country": "United Kingdom",
-      "url": "https://api.smartrecruiters.com/v1/companies/gdmsi/postings/744000167427729",
-      "company": "General Dynamics UK",
-      "source": "smartrecruiters",
-      "matchReason": "level+tech",
-      "priorityTier": "standard",
-      "postedAt": "2026-12-16T13:10:46.648Z",
-      "daysAgo": "10d"
     },
     {
       "id": "d0e78ab0-92ac-4fec-a667-837fa371b1db",
