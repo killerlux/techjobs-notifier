@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-27T11:45:38.536Z",
+  "generatedAt": "2026-12-28T14:11:18.484Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 666,
+    "healthy": 662,
     "degraded": 4,
-    "empty": 37,
-    "fetch_error": 145,
+    "empty": 38,
+    "fetch_error": 148,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -255,6 +255,15 @@
       "checkedUrls": []
     },
     {
+      "company": "CGS Federal (Contact Government Services)",
+      "type": "lever",
+      "slug": "cgsfederal",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Chalk",
       "type": "greenhouse",
       "slug": "chalkinc",
@@ -288,6 +297,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/clearer?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Commonwealth Fusion Systems",
+      "type": "lever",
+      "slug": "cfsenergy",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1296,6 +1314,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/wolve?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Wyetech",
+      "type": "lever",
+      "slug": "wyetechllc",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
