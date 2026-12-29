@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T14:11:18.484Z",
+  "generatedAt": "2026-12-29T13:29:50.605Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 662,
-    "degraded": 4,
-    "empty": 38,
-    "fetch_error": 148,
+    "healthy": 658,
+    "degraded": 5,
+    "empty": 37,
+    "fetch_error": 152,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -108,6 +108,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/aprio?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Ardent",
+      "type": "greenhouse",
+      "slug": "ardentmc",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://boards-api.greenhouse.io/v1/boards/ardentmc/jobs?content=true -> 404",
       "checkedUrls": []
     },
     {
@@ -255,15 +264,6 @@
       "checkedUrls": []
     },
     {
-      "company": "CGS Federal (Contact Government Services)",
-      "type": "lever",
-      "slug": "cgsfederal",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "Chalk",
       "type": "greenhouse",
       "slug": "chalkinc",
@@ -300,12 +300,12 @@
       "checkedUrls": []
     },
     {
-      "company": "Commonwealth Fusion Systems",
+      "company": "CommonLit",
       "type": "lever",
-      "slug": "cfsenergy",
+      "slug": "commonlit",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "This operation was aborted",
+      "error": "https://api.lever.co/v0/postings/commonlit?mode=json -> 404",
       "checkedUrls": []
     },
     {
@@ -378,6 +378,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://jobs.ashbyhq.com/dosespot -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "E-Space",
+      "type": "lever",
+      "slug": "espace",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -759,6 +768,15 @@
       "checkedUrls": []
     },
     {
+      "company": "MCA Connect",
+      "type": "lever",
+      "slug": "mcaconnect",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Meshy",
       "type": "greenhouse",
       "slug": "meshy",
@@ -792,6 +810,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/modernizingmedicineinc/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Monterey Technologies",
+      "type": "lever",
+      "slug": "mti-inc",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -882,6 +909,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs?limit=200 -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "PredictX",
+      "type": "lever",
+      "slug": "pibenchmark",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1026,6 +1062,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/saronic?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Saviynt",
+      "type": "lever",
+      "slug": "saviynt",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1314,15 +1359,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/wolve?mode=json -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Wyetech",
-      "type": "lever",
-      "slug": "wyetechllc",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
