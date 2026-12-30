@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T23:01:51.512Z",
-  "count": 2,
+  "generatedAt": "2026-12-30T18:59:44.718Z",
+  "count": 3,
   "results": [
     {
       "id": "d0e78ab0-92ac-4fec-a667-837fa371b1db",
@@ -23,6 +23,19 @@
       "source": "ashby",
       "matchReason": "level+tech",
       "priorityTier": "standard"
+    },
+    {
+      "id": "5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489",
+      "title": "AI Data Specialist - Maltese",
+      "location": "Valletta",
+      "country": "Malta",
+      "url": "https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489",
+      "company": "RWS",
+      "source": "lever",
+      "matchReason": "level+tech",
+      "priorityTier": "standard",
+      "postedAt": 1798654434584,
+      "daysAgo": "0d"
     }
   ]
 }
