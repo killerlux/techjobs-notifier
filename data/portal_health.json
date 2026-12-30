@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T13:29:50.605Z",
+  "generatedAt": "2026-12-30T12:47:37.966Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 658,
+    "healthy": 660,
     "degraded": 5,
-    "empty": 37,
-    "fetch_error": 152,
+    "empty": 36,
+    "fetch_error": 151,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -381,15 +381,6 @@
       "checkedUrls": []
     },
     {
-      "company": "E-Space",
-      "type": "lever",
-      "slug": "espace",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "E2 Optics",
       "type": "lever",
       "slug": "e2optics",
@@ -431,7 +422,7 @@
       "slug": "cordtechnologies",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "https://api.lever.co/v0/postings/cordtechnologies?mode=json -> 404",
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -495,6 +486,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/galileofinancialtechnologies/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Gauntlet Networks",
+      "type": "lever",
+      "slug": "gauntlet",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -768,15 +768,6 @@
       "checkedUrls": []
     },
     {
-      "company": "MCA Connect",
-      "type": "lever",
-      "slug": "mcaconnect",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "Meshy",
       "type": "greenhouse",
       "slug": "meshy",
@@ -810,15 +801,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/modernizingmedicineinc/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Monterey Technologies",
-      "type": "lever",
-      "slug": "mti-inc",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -894,6 +876,15 @@
       "checkedUrls": []
     },
     {
+      "company": "PingWind",
+      "type": "lever",
+      "slug": "pingwind",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
+      "checkedUrls": []
+    },
+    {
       "company": "Pioneering Evolution",
       "type": "greenhouse",
       "slug": "pioneeringevolution",
@@ -909,15 +900,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs?limit=200 -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "PredictX",
-      "type": "lever",
-      "slug": "pibenchmark",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1065,15 +1047,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Saviynt",
-      "type": "lever",
-      "slug": "saviynt",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "SciTec",
       "type": "workable",
       "slug": "scitec",
@@ -1143,6 +1116,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/sprucesystems?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "StarCompliance",
+      "type": "lever",
+      "slug": "starcompliance",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1368,6 +1350,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Xsolla",
+      "type": "lever",
+      "slug": "xsolla",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
