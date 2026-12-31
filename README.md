@@ -10,4 +10,4 @@
 |---|---|---|---|---|---|---|---|
 | Sierra | Software Engineer, Agent (New Grad 2027) | standard | United Kingdom | London | - | ashby | [Apply](https://jobs.ashbyhq.com/sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db) |
 | Sierra | Software Engineer, Agent (New Grad 2027) | standard | Singapore | Singapore | - | ashby | [Apply](https://jobs.ashbyhq.com/sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) |
-| RWS | AI Data Specialist - Maltese | standard | Malta | Valletta | 0d | lever | [Apply](https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489) |
+| RWS | AI Data Specialist - Maltese | standard | Malta | Valletta | 1d | lever | [Apply](https://jobs.lever.co/rws/5e7db9e1-5ca8-42e0-bd4f-ccdc415f0489) |
