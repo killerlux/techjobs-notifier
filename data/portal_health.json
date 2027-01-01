@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-31T13:02:33.522Z",
+  "generatedAt": "2027-01-01T13:37:15.287Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 659,
+    "healthy": 660,
     "degraded": 5,
-    "empty": 36,
-    "fetch_error": 152,
+    "empty": 39,
+    "fetch_error": 148,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -18,15 +18,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Agile Defense",
-      "type": "lever",
-      "slug": "agile-defense",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -171,15 +162,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/universityofchicago/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Beghou Consulting",
-      "type": "lever",
-      "slug": "beghouconsulting",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -579,15 +561,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Hermeus",
-      "type": "lever",
-      "slug": "hermeus",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "iHerb",
       "type": "greenhouse",
       "slug": "iherb",
@@ -903,15 +876,6 @@
       "checkedUrls": []
     },
     {
-      "company": "Plusgrade",
-      "type": "lever",
-      "slug": "plusgrade",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
-      "checkedUrls": []
-    },
-    {
       "company": "pony.ai",
       "type": "workable",
       "slug": "pony-dot-ai",
@@ -927,6 +891,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://api.lever.co/v0/postings/procept-biorobotics?mode=json -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Protegrity",
+      "type": "ashby",
+      "slug": "protegrity",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "https://jobs.ashbyhq.com/protegrity -> 404",
       "checkedUrls": []
     },
     {
@@ -1151,7 +1124,7 @@
       "slug": "sylvera",
       "status": "fetch_error",
       "jobsCount": 0,
-      "error": "This operation was aborted",
+      "error": "https://api.lever.co/v0/postings/sylvera?mode=json -> 404",
       "checkedUrls": []
     },
     {
@@ -1359,15 +1332,6 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/xai/jobs?content=true -> 404",
-      "checkedUrls": []
-    },
-    {
-      "company": "Xsolla",
-      "type": "lever",
-      "slug": "xsolla",
-      "status": "fetch_error",
-      "jobsCount": 0,
-      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
