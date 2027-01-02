@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T13:37:15.287Z",
+  "generatedAt": "2027-01-02T12:09:53.674Z",
   "source": "data/companies_all.json",
   "summary": {
     "total": 2310,
-    "healthy": 660,
+    "healthy": 658,
     "degraded": 5,
     "empty": 39,
-    "fetch_error": 148,
+    "fetch_error": 150,
     "unsupported": 1457,
     "misconfigured": 1
   },
@@ -27,6 +27,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/agilespaceindustries/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "AHEAD",
+      "type": "lever",
+      "slug": "thinkahead",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
@@ -1287,6 +1296,15 @@
       "status": "fetch_error",
       "jobsCount": 0,
       "error": "https://boards-api.greenhouse.io/v1/boards/valon/jobs?content=true -> 404",
+      "checkedUrls": []
+    },
+    {
+      "company": "Veeva Systems",
+      "type": "lever",
+      "slug": "veeva",
+      "status": "fetch_error",
+      "jobsCount": 0,
+      "error": "This operation was aborted",
       "checkedUrls": []
     },
     {
